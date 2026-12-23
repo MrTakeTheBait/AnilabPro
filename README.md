@@ -9,14 +9,8 @@ AniLab Pro
 </p><p align="center">
   AniLab Pro is a modern Android anime application designed to provide a smooth, elegant, and convenient anime browsing experience.
 </p><p align="center">
-  <a href="https://github.com/MrTakeTheBait/AnilabPro/releases/latest/download/AniLab-Pro.apk">
-    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
-  </a>
   <a href="https://github.com/MrTakeTheBait/AnilabPro/releases">
-    <img src="https://img.shields.io/badge/ALL%20RELEASES-16A34A?style=for-the-badge&logo=github&logoColor=white" alt="All Releases" />
-  </a>
-  <a href="https://github.com/MrTakeTheBait/AnilabPro">
-    <img src="https://img.shields.io/badge/SOURCE%20CODE-15803D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+    <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
   </a>
 </p>---
 
@@ -45,18 +39,18 @@ The application brings together anime discovery, detailed information, and a str
 
 📥 Download
 
-Get the latest version directly from GitHub Releases.
+Visit the GitHub Releases page to find and download the latest version of AniLab Pro.
 
 <p align="center">
-  <a href="https://github.com/MrTakeTheBait/AnilabPro/releases/latest/download/AniLab-Pro.apk">
+  <a href="https://github.com/MrTakeTheBait/AnilabPro/releases">
     <img src="https://img.shields.io/badge/DOWNLOAD%20ANI%20LAB%20PRO-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download AniLab Pro" />
   </a>
 </p>Installation:
 
-1. Download the latest APK.
-2. Open the downloaded file.
-3. Allow installation from your browser or file manager if Android asks.
-4. Install AniLab Pro and enjoy.
+1. Open the Releases page.
+2. Select the latest version.
+3. Download the APK file.
+4. Open the downloaded file and install AniLab Pro.
 
 📊 Repository Statistics
 
