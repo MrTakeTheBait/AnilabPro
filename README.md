@@ -2,7 +2,7 @@ AniLab Pro
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/MrTakeTheBait/AnilabPro?style=for-the-badge&label=Latest%20Version&color=22C55E" />
-  <img src="https://img.shields.io/badge/Total%20Downloads-45k-22C55E?style=for-the-badge" />
+  <img src="https://img.shields.io/github/downloads/MrTakeTheBait/AnilabPro/total?style=for-the-badge&label=Total%20Downloads&color=22C55E" />
 </p>
 
 <p align="center">
@@ -64,8 +64,7 @@ Installation:
 📊 Repository Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/downloads-45k-22C55E?style=for-the-badge" />
-  <img src="https://img.shields.io/github/forks/MrTakeTheBait/AnilabPro?style=for-the-badge&color=22C55E" />
+  <img src="https://img.shields.io/github/downloads/MrTakeTheBait/AnilabPro/total?style=for-the-badge&color=22C55E" />
 </p>
 
 ⚖️ Copyright & Disclaimer
