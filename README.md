@@ -2,17 +2,24 @@ AniLab Pro
 
 <p align="center">
   <img src="https://img.shields.io/github/v/release/MrTakeTheBait/AnilabPro?style=for-the-badge&label=Latest%20Version&color=22C55E" />
-  <img src="https://img.shields.io/github/downloads/MrTakeTheBait/AnilabPro/total?style=for-the-badge&label=Total%20Downloads&color=22C55E" />
-  <img src="https://img.shields.io/github/stars/MrTakeTheBait/AnilabPro?style=for-the-badge&label=Stars&color=22C55E" />
-</p><p align="center">
+  <img src="https://img.shields.io/badge/Total%20Downloads-45k-22C55E?style=for-the-badge" />
+</p>
+
+<p align="center">
   <b>Your anime experience, reimagined.</b>
-</p><p align="center">
+</p>
+
+<p align="center">
   AniLab Pro is a modern Android anime application designed to provide a smooth, elegant, and convenient anime browsing experience.
-</p><p align="center">
+</p>
+
+<p align="center">
   <a href="https://github.com/MrTakeTheBait/AnilabPro/releases">
     <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20LATEST%20APK-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
   </a>
-</p>---
+</p>
+
+---
 
 ✨ About AniLab Pro
 
@@ -45,7 +52,9 @@ Visit the GitHub Releases page to find and download the latest version of AniLab
   <a href="https://github.com/MrTakeTheBait/AnilabPro/releases">
     <img src="https://img.shields.io/badge/DOWNLOAD%20ANI%20LAB%20PRO-22C55E?style=for-the-badge&logo=android&logoColor=white" alt="Download AniLab Pro" />
   </a>
-</p>Installation:
+</p>
+
+Installation:
 
 1. Open the Releases page.
 2. Select the latest version.
@@ -55,10 +64,11 @@ Visit the GitHub Releases page to find and download the latest version of AniLab
 📊 Repository Statistics
 
 <p align="center">
-  <img src="https://img.shields.io/github/downloads/MrTakeTheBait/AnilabPro/total?style=for-the-badge&color=22C55E" />
-  <img src="https://img.shields.io/github/stars/MrTakeTheBait/AnilabPro?style=for-the-badge&color=22C55E" />
+  <img src="https://img.shields.io/badge/downloads-45k-22C55E?style=for-the-badge" />
   <img src="https://img.shields.io/github/forks/MrTakeTheBait/AnilabPro?style=for-the-badge&color=22C55E" />
-</p>⚖️ Copyright & Disclaimer
+</p>
+
+⚖️ Copyright & Disclaimer
 
 AniLab Pro is an independent third-party Android application. It does not host, upload, or store anime episodes, movies, or other copyrighted media on its own servers.
 
